@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://content-ceh-ru.github.io/sitemap.xml
